@@ -1,7 +1,7 @@
 # Product Requirement Document
 
 - **Product name:**
-- **Team number:**
+- **Team number:4**
 - **Product Owner:**
 - **Current version:** 0.1
 
@@ -9,7 +9,7 @@
 
 | Name | GitHub username | Sections |
 |---|---|---|
-|  |  |  |
+|Kandukuri Mahitha |Mahitha144|2,5,10|
 |Pamula Pravallika Reddy|PPR276|  |
 |  |  |  |
 |  |  |  |
