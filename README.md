@@ -11,7 +11,7 @@
 |---|---|---|
 |Kandukuri Mahitha |Mahitha144|2,5,10|
 |Pamula Pravallika Reddy|PPR276|6,7,8|
-| M.Roopesh | Roopesh29-2006 |  |
+| M.Roopesh | Roopesh29-2006 |14,15  |
 | Santhan |Santhan-Kurra  |  |
 | M.A Rohit Surya |rohitsurya3010  |  |
 |  |  |  |
@@ -38,8 +38,8 @@ Change **Status** to `Draft` or `Done` as you go.
 | [11. Mind Map](11_Mind_Map.md) | Homework | Not started |
 | [12. Competitor Analysis](12_Competitor_Analysis.md) | Homework | Not started |
 | [13. SWOT Analysis](13_SWOT_Analysis.md) | Homework | Not started |
-| [14. Project Scope](14_Project_Scope.md) | Lab 6 | Not started |
-| [15. Stakeholder Matrix](15_Stakeholder_Matrix.md) | Lab 6 | Not started |
+| [14. Project Scope](14_Project_Scope.md) | Lab 6 |  started |
+| [15. Stakeholder Matrix](15_Stakeholder_Matrix.md) | Lab 6 |  started |
 | [16. Release Plan](16_Release_Plan.md) | Next labs | Not started |
 | [17. Themes and Epics](17_Themes_and_Epics.md) | Next labs | Not started |
 | [18. Release 1 User Stories](18_Release_1_User_Stories.md) | Next labs | Not started |
