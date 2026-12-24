@@ -12,9 +12,9 @@
 |Kandukuri Mahitha |Mahitha144|2,5,10|
 |Pamula Pravallika Reddy|PPR276|6,7,8|
 | M.Roopesh | Roopesh29-2006 |14,15  |
-| Santhan |Santhan-Kurra  |  |
+| Santhan |Santhan-Kurra  | 23,28 |
 | M.A Rohit Surya |rohitsurya3010  |  |
-|  |  |  |
+| Sanjay Iyer  | SanjayIyer |9  |
 |  |  |  |
 |  |  |  |
 |  |  |  |
