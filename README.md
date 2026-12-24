@@ -10,7 +10,7 @@
 | Name | GitHub username | Sections |
 |---|---|---|
 |  |  |  |
-|  |  |  |
+|Pamula Pravallika Reddy|PPR276|  |
 |  |  |  |
 |  |  |  |
 |  |  |  |
