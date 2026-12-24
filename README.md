@@ -1,8 +1,8 @@
 # Product Requirement Document
 
-- **Product name:**
+- **Product name:FinVault**
 - **Team number:4**
-- **Product Owner:**
+- **Product Owner:Kandukuri Mahitha**
 - **Current version:** 0.1
 
 ## Team
