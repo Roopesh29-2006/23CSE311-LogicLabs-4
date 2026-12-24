@@ -5,7 +5,7 @@
 | Name | GitHub username | Sections |
 |---|---|---|
 | Roopesh |Roopesh29-2006  |  |
-|  |  |  |
+|Pamula Pravallika Reddy|PPR276|  |
 |  |  |  |
 |  |  |  |
 |  |  |  |
