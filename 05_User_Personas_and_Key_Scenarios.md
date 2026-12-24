@@ -1,37 +1,29 @@
 # 5. User Personas and Key Scenarios
 
-**Written by:** 
+Written by:Kandukuri Mahitha
 
-> **Guide** (delete these lines when the section is finished)
->
-> - Describe 2 different kinds of users. Give each one a name, a goal and a frustration.
-> - Then write one short scenario for each: what do they do, step by step, when they use your product?
-> - Would the two personas want different things? If not, choose another one.
->
-> **Example, from a canteen app:** Priya, hosteller. Goal: eat lunch and reach class by 1:20. Frustration: she cannot tell how long the queue will take.
+Persona 1
 
-## Persona 1
+- Name and role: Priya – 20-year-old college student.
+- Goal: To manage her monthly pocket money, control daily expenses and save some money.
+- Frustration: She often spends money on food, travel and shopping without realising how much she has spent.
+- How they handle the problem today: She checks her bank balance or remembers her expenses, but does not maintain a proper record.
 
-- **Name and role:** 
-- **Goal:** 
-- **Frustration:** 
-- **How they handle the problem today:** 
+Scenario
 
-### Scenario
+1. Priya opens the Personal Finance Manager application and enters her monthly pocket money.
+2. Whenever she spends money on food, travel or shopping, she records the expense in the application.
+3. She checks her monthly spending summary to understand where most of her money goes and how much she can save.
 
-1. 
-2. 
-3. 
+Persona 2
 
-## Persona 2
+- Name and role: Rahul – 28-year-old working professional.
+- Goal: To manage his monthly salary, control unnecessary spending and achieve his savings goals.
+- Frustration: He has difficulty tracking expenses such as rent, groceries, electricity bills and entertainment. He often realises that he has overspent only at the end of the month.
+- How they handle the problem today: He checks bank statements and uses a spreadsheet to track some of his monthly expenses, but finds it difficult to analyse his spending habits.
 
-- **Name and role:** 
-- **Goal:** 
-- **Frustration:** 
-- **How they handle the problem today:** 
+Scenario
 
-### Scenario
-
-1. 
-2. 
-3. 
+1. Rahul opens the Personal Finance Manager application and enters his monthly salary.
+2. He records his regular expenses, such as rent, groceries, bills and travel, under different categories.
+3. At the end of the month, he views the spending charts and insights to identify unnecessary expenses and plan his savings better.
