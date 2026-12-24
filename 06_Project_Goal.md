@@ -1,13 +1,7 @@
 # 6. Project Goal
 
-**Written by:** 
+**Written by:Pamula Pravallika Reddy** 
 
-> **Guide** (delete these lines when the section is finished)
->
-> - One or two sentences only.
-> - What will be better for the user when your product exists?
-> - Write the result, not the features.
->
-> **Example, from a canteen app:** Hostel students can get lunch without losing their break to a queue.
+Individuals can better understand their spending habits, manage their budgets effectively, and make informed financial decisions without the burden of manual financial tracking. The goal is to help users reduce unnecessary expenses, develop consistent saving habits, and gain greater control over their personal finances.
 
 
