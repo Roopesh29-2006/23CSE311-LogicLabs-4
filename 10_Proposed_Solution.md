@@ -1,7 +1,6 @@
 # 10. Proposed Solution
-10. Proposed Solution
 
-Written by: [Your Name]
+Written by: Kandukuri Mahitha
 
 Our solution in short
 
@@ -34,8 +33,10 @@ Personalised Savings Suggestions| Receive simple suggestions based on spending p
 
 | Feature | What the user can do | Challenge it fixes (section 9) |
 |---|---|---|
+|Income and Expense Tracking  |Add, edit and delete daily income and expense records  |Manual work and difficulty maintaining expense records.  |
 |   |  |  |
 |   |  |  |
 |   |  |  |
 |   |  |  |
-|   |  |  |
+Personalised Savings Suggestions| Receive simple suggestions based on spending patterns to reduce unnecessary expenses.| Difficulty identifying unnecessary spending and improving savings.
+
