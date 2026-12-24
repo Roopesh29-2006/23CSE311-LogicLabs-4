@@ -10,7 +10,7 @@
 | Name | GitHub username | Sections |
 |---|---|---|
 |Kandukuri Mahitha |Mahitha144|2,5,10|
-|Pamula Pravallika Reddy|PPR276|  |
+|Pamula Pravallika Reddy|PPR276|6,7,8|
 |  |  |  |
 |  |  |  |
 |  |  |  |
