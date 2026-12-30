@@ -13,7 +13,7 @@
 |Pamula Pravallika Reddy|PPR276|6,7,8|
 | M.Roopesh | Roopesh29-2006 |14,15  |
 | Santhan |Santhan-Kurra  | 23 |
-| M.A Rohit Surya |rohitsurya3010  | 24 |
+| M.A Rohit Surya |rohitsurya3010  | 1,3 |
 | Sanjay Iyer  | SanjayIyer7 |9,28  |
 |  |  |  |
 |  |  |  |
